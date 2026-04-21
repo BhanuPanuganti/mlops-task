@@ -1,0 +1,14 @@
+2026-04-22T04:50:29 [INFO] === Job started at 2026-04-21T23:20:29.181178+00:00 ===
+2026-04-22T04:50:29 [INFO] Parameters - input=data.csv | config=config.yaml | output=metrics.json | log=run.log
+2026-04-22T04:50:29 [INFO] Config loaded - seed=42 | window=5 | version=v1
+2026-04-22T04:50:29 [DEBUG] NumPy random seed set to 42
+2026-04-22T04:50:29 [INFO] Dataset loaded - 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-04-22T04:50:29 [INFO] Step: computing rolling mean (window=5)
+2026-04-22T04:50:29 [DEBUG] Computing rolling mean with window=5
+2026-04-22T04:50:29 [INFO] Rolling mean computed - 4 rows have NaN (warm-up period, excluded from signal).
+2026-04-22T04:50:29 [INFO] Step: generating binary signal
+2026-04-22T04:50:29 [DEBUG] Generating binary signal from close vs rolling_mean
+2026-04-22T04:50:29 [INFO] Signal generated - 9996 valid rows | signal=1: 4989 | signal=0: 5007
+2026-04-22T04:50:29 [INFO] Metrics - rows_processed=9996 | signal_rate=0.4991 | latency_ms=31.14
+2026-04-22T04:50:29 [INFO] Metrics written to metrics.json
+2026-04-22T04:50:29 [INFO] === Job finished successfully at 2026-04-21T23:20:29.222302+00:00 ===
